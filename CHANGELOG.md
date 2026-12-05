@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.15](https://github.com/TerraCycleUS/loop-client/compare/v2.0.14...v2.0.15) (2026-12-05)
+
+
+### Build System
+
+* **deps:** bump rack from 3.2.8 to 3.2.9 ([#72](https://github.com/TerraCycleUS/loop-client/issues/72)) ([babc568](https://github.com/TerraCycleUS/loop-client/commit/babc568909137daf8fa72d47a0e3160e53491cff))
+
 ## [2.0.14](https://github.com/TerraCycleUS/loop-client/compare/v2.0.13...v2.0.14) (2026-12-05)
 
 
