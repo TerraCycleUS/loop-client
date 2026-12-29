@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.16](https://github.com/TerraCycleUS/loop-client/compare/v2.0.15...v2.0.16) (2026-12-29)
+
+
+### Maintenance
+
+* **deps:** update dependency webmock to v6 ([#76](https://github.com/TerraCycleUS/loop-client/issues/76)) ([d1e40a3](https://github.com/TerraCycleUS/loop-client/commit/d1e40a3278ec159e9d33cacf36bf239b351e300b))
+
 ## [2.0.15](https://github.com/TerraCycleUS/loop-client/compare/v2.0.14...v2.0.15) (2026-12-05)
 
 
